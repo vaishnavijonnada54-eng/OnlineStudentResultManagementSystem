@@ -1,0 +1,84 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+.result-title
+{
+    text-align: center;
+    margin-bottom: 20px;
+    color:rgb(222, 222, 227)
+}
+h2{
+    background-color: darkblue;
+    padding:15px;
+    border-radius:10px ;
+    box-shadow: 0 0 0 2px rgba(0,0,0,1);
+}
+.result
+{
+    width:50%;
+    max-width: 400px;
+    background:white;
+    padding:25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgb(0, 0, 0);
+}
+.field{
+    margin-bottom: 15px;
+}
+label{
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color:navy;
+}
+input{
+    width:100%;
+    padding:10px;
+    font-size: 14px;
+    border-radius: 6px; 
+}
+input :focus{
+    outline: none;
+    border-color: #2563eb ;
+    box-shadow: 0 0 0 2px rgba(37,99,235,0.3);
+}
+.calculatebtn{
+    width:100%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color: darkblue;
+    color:white;
+    border: none;
+    border-radius: 200px;
+    font-size: 18px;
+     cursor: pointer;
+     font-family: Arial, Helvetica, sans-serif;
+}
+.calculatebtn:hover{
+    background-color:rgb(50, 48, 195);
+}
+.resultoutput{
+    margin-top: 20px;
+    padding: 15px;
+    background: rgb(232, 239, 240);
+    border-radius: 25px;
+}
+.resultoutput strong{
+    color:navy;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.resultoutput span{
+    color:lightblue;
+    font-weight: 600;
+}
+    
